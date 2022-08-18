@@ -1,1 +1,38 @@
-Welcome to the ModernCryptography-Fall2022 wiki!
+# CS 601.642/442: Modern Cryptography (Fall 2022)
+
+## Overview
+
+Modern Cryptography includes seemingly paradoxical notions such as communicating privately without a shared secret, proving things without leaking knowledge, and computing on encrypted data. In this challenging but rewarding course we will start from the basics of private and public key cryptography and go all the way up to advanced notions such as zero-knowledge proofs and secure computation. Time permitting, we also cover emerging topics such as quantum cryptography, differential privacy and secure machine learning.
+
+The class will focus on rigorous proofs and require mathematical maturity.
+
+## Administrative
+
+**Instructor**: Abhishek Jain (abhishek [AT] cs [dot] jhu [dot] edu)
+
+- Lectures: 1:30 pm - 2:45 pm ET, Monday and Wednesday
+- Office Hours: 9:30am - 10:30am ET, Tuesday
+
+**Grading**: 45% Homework, 20% Midterm, 25% Final, 10% Class participation
+
+**Homeworks**: Submit via Gradescope (TODO: Add link and entry code)
+
+**Discussion Board**: (TODO: Add link)
+
+**TA**: Harry Eldridge (heldrid2 [AT] jh [dot] edu)
+
+- Office Hours: 4:30pm - 5:30pm, Monday
+
+## Text
+
+There is no required textbook; the course material will consist of lecture slides. See also scribes from a previous version of this course as well as other resources below.
+
+- Lecture Notes. (Slightly outdated as the current version of the course has undergone some changes. Much of the core material remains the same.) TODO: Add file and link
+- Useful Resources TODO: Add link
+
+Some parts of this course are adapted from [The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/) by Mike Rosulek and [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) by Rafael Pass and Abhi Shelat.
+
+## Course Syllabus and Homeworks
+
+- Course syllabus page (includes lecture slides and additional reading material). TODO: Add link
+- Homeworks and Exams page (contains the due dates of all homeworks and exams). TODO: Add link
