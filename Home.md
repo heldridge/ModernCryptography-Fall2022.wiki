@@ -28,7 +28,7 @@ The class will focus on rigorous proofs and require mathematical maturity.
 There is no required textbook; the course material will consist of lecture slides. See also scribes from a previous version of this course as well as other resources below.
 
 - [Lecture Notes.](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/lecture-notes.pdf) (Slightly outdated as the current version of the course has undergone some changes. Much of the core material remains the same.)
-- Useful Resources TODO: Add link
+- [Useful Resources.](https://github.com/heldridge/ModernCryptography-Fall2022/wiki/Other-Resources)
 
 Some parts of this course are adapted from [The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/) by Mike Rosulek and [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) by Rafael Pass and Abhi Shelat.
 
