@@ -34,5 +34,5 @@ Some parts of this course are adapted from [The Joy of Cryptography](http://web.
 
 ## Course Syllabus and Homeworks
 
-- Course syllabus page (includes lecture slides and additional reading material). TODO: Add link
-- Homeworks and Exams page (contains the due dates of all homeworks and exams). TODO: Add link
+- [Course syllabus page](https://github.com/heldridge/ModernCryptography-Fall2022/wiki/Syllabus) (includes lecture slides and additional reading material).
+- [Homeworks and Exams page](https://github.com/heldridge/ModernCryptography-Fall2022/wiki/Homeworks-and-Exams) (contains the due dates of all homeworks and exams).
