@@ -131,9 +131,9 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Nov 23: No class, Fall Recess**
 
-**Nov 28: Advanced Class I-Differential Privacy (Guest Lecture by Jalaj Upadhyay)**
+**Nov 28: Advanced Class TBD**
 
-**Nov 30: Advanced Class II-Quantum Cryptography (Guest Lecture by Prabhanjan Ananth)**
+**Nov 30: Advanced Class TBD**
 
 **Dec 5: Advanced Class TBD**
 
