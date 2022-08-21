@@ -1,5 +1,3 @@
-# Other Resources
-
 ### Useful Lecture Notes
 
 - [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf), Rafael Pass and Abhi Shelat

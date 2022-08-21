@@ -1,5 +1,3 @@
-# Homeworks and Exams
-
 All homeworks will be uploaded here on the respective release dates and must be submitted via [Gradescope](https://www.gradescope.com/) by the due date.
 
 Homework 1
