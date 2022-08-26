@@ -36,3 +36,7 @@ Some parts of this course are adapted from [The Joy of Cryptography](http://web.
 
 - [Course syllabus page](https://github.com/heldridge/ModernCryptography-Fall2022/wiki/Syllabus) (includes lecture slides and additional reading material).
 - [Homeworks and Exams page](https://github.com/heldridge/ModernCryptography-Fall2022/wiki/Homeworks-and-Exams) (contains the due dates of all homeworks and exams).
+
+## Accommodations
+
+All students with disabilities who require accommodations for this course should contact me (heldrid2 [at] jh [dot] edu) at their earliest convenience to discuss their specific needs. If you have a disability and are requesting accommodations, you must be registered with Home office of [Student Disability Services](https://studentaffairs.jhu.edu/disabilities/) (101 Shaffer Hall; 410-516-4720) to receive accommodations.
