@@ -21,7 +21,7 @@ The class will focus on rigorous proofs and require mathematical maturity.
 
 **TA**: Harry Eldridge (heldrid2 [AT] jh [dot] edu)
 
-- Office Hours: 4:30pm - 5:30pm, Monday
+- Office Hours: 4:30pm - 5:30pm ET, Monday
 
 ## Text
 
