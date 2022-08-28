@@ -17,7 +17,7 @@ The class will focus on rigorous proofs and require mathematical maturity.
 
 **Homeworks**: Submit via Gradescope (TODO: Add link and entry code)
 
-**Discussion Board**: (TODO: Add link)
+**Discussion Board**: We will use Campuswire for Q&A. The link to sign up is [https://campuswire.com/p/GB62826D3](https://campuswire.com/p/GB62826D3)
 
 **TA**: Harry Eldridge (heldrid2 [AT] jh [dot] edu)
 
