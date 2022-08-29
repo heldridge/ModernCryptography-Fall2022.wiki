@@ -2,7 +2,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Aug 29: Introduction**
 
-- [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L00.pdf)
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L00__Pre_reqs_Refresher.pdf)
 - Required reading: Chapter [0](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap0.pdf) from The Joy of Cryptography
 
 **Aug 31: One-time Pad and Basics of Provable Security I**
