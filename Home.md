@@ -15,13 +15,13 @@ The class will focus on rigorous proofs and require mathematical maturity.
 
 **Grading**: 45% Homework, 20% Midterm, 25% Final, 10% Class participation
 
-**Homeworks**: Submit via Gradescope (TODO: Add link and entry code)
+**Homeworks**: Submit via [Gradescope](https://www.gradescope.com/). Join the class With entry code **RZ733P**.
 
 **Discussion Board**: We will use Campuswire for Q&A. The link to sign up is [https://campuswire.com/p/GB62826D3](https://campuswire.com/p/GB62826D3)
 
 **TA**: Harry Eldridge (heldrid2 [AT] jh [dot] edu)
 
-- Office Hours: 4:30pm - 5:30pm ET, Monday
+- Office Hours: 4:45pm - 5:45pm ET, Monday
 
 ## Text
 
