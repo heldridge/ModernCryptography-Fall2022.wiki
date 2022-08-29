@@ -17,7 +17,7 @@ The class will focus on rigorous proofs and require mathematical maturity.
 
 **Homeworks**: Submit via [Gradescope](https://www.gradescope.com/). Join the class With entry code **RZ733P**.
 
-**Discussion Board**: We will use Campuswire for Q&A. The link to sign up is [https://campuswire.com/p/GB62826D3](https://campuswire.com/p/GB62826D3)
+**Discussion Board**: We will use Campuswire for Q&A. The link to sign up is [https://campuswire.com/p/GB62826D3](https://campuswire.com/p/GB62826D3), entry code **6931**
 
 **TA**: Harry Eldridge (heldrid2 [AT] jh [dot] edu), Malone 360 desk 359
 
