@@ -1,4 +1,4 @@
-The syllabus below is tentative and dates and topics may change. Lecture Slides and additional reading material will be updated here on a regular basis. Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=0b352a76-2477-45fd-8d53-ac25001db6df).
+The syllabus below is tentative and dates and topics may change. Lecture Slides and additional reading material will be updated here on a regular basis. 
 
 **Aug 29: Introduction**
 
@@ -6,7 +6,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Required reading: Chapter [0](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap0.pdf) from The Joy of Cryptography
 
 **Aug 31: One-time Pad and Basics of Provable Security I**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L01__OTP_and_ProvSec_I.pdf)
 - Additional reading: Chapter [1](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap1.pdf) and [2](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap2.pdf) from The Joy of Cryptography.
 
 **Sep 2: HW1 released (Due on Sep 14 at 1:30pm)**
