@@ -1,6 +1,6 @@
 All homeworks will be uploaded here on the respective release dates and must be submitted via [Gradescope](https://www.gradescope.com/) by the due date.
 
-Homework 1
+[Homework 1](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/hw1.pdf)
 
 - Release Date: September 2, 2022 at 12:00am
 - Due Date: September 14, 2020 at 1:30pm
