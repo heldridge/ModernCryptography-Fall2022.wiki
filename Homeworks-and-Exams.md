@@ -1,6 +1,11 @@
 All homeworks will be uploaded here on the respective release dates and must be submitted via [Gradescope](https://www.gradescope.com/) by the due date.
 
+LaTeX versions of the homeworks will also be released. To compile them make sure that the shared [localdefs](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/latex/localdefs.tex)
+file is in the same directory.
+
 [Homework 1](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/hw1.pdf)
+
+[LaTeX version](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/latex/hw1.tex)
 
 - Release Date: September 2, 2022 at 12:00am
 - Due Date: September 14, 2020 at 1:30pm
