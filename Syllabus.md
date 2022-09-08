@@ -14,7 +14,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Sep 5: Labor Day (No class)**
 
 **Sep 7: Basics of Provable Security II**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L02__ProvSec_II.pdf)
 - Additional reading: Chapter [2](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap2.pdf) from The Joy of Cryptography.
 
 **Sep 12: Computational Security and Pseudorandomness I**
