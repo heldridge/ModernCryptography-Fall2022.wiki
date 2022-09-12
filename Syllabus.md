@@ -18,7 +18,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Additional reading: Chapter [2](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap2.pdf) from The Joy of Cryptography.
 
 **Sep 12: Computational Security and Pseudorandomness I**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L03__CompSec.pdf)
 - Additional reading: Chapter [4](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap4.pdf) and [5](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap5.pdf) from The Joy of Cryptography.
 
 **Sep 14: Pseudorandomness II**
