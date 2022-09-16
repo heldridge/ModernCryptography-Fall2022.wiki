@@ -22,14 +22,14 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Additional reading: Chapter [4](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap4.pdf) and [5](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap5.pdf) from The Joy of Cryptography.
 
 **Sep 14: Pseudorandomness II**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L04__PRG.pdf)
 - Additional Reading: Chapter [5](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap5.pdf) from The Joy of Cryptography and Chapter [4](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf) from Notes by Yehuda Lindell
 - **HW1 due at 1:30pm**
 
 **Sep 16: HW2 released (Due on Sep 28 at 1:30pm)**
 
 **Sep 19: Pseudorandomness III and One-Way Functions I**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L05__PRG___OWF.pdf)
 - Additional Reading: Chapter [2](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.140.9755&rep=rep1&type=pdf) from Lecture Notes by Goldwasser and Bellare.
 
 **Sep 21: One-Way Functions II**
