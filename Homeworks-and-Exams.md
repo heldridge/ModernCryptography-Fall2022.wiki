@@ -1,4 +1,4 @@
-All homeworks will be uploaded here on the respective release dates and must be submitted via [Gradescope](https://www.gradescope.com/) by the due date.
+All homeworks will be released on Campuswire on the respective release dates and must be submitted via [Gradescope](https://www.gradescope.com/) by the due date.
 
 LaTeX versions of the homeworks will also be released. To compile them make sure that the shared [localdefs](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/latex/localdefs.tex)
 file is in the same directory.
