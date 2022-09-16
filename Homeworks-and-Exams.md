@@ -10,7 +10,9 @@ file is in the same directory.
 - Release Date: September 2, 2022 at 12:00am
 - Due Date: September 14, 2020 at 1:30pm
 
-Homework 2
+[Homework 2](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/hw2.pdf)
+
+[LaTeX version](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/latex/hw2.tex)
 
 - Release Date: September 16, 2022 at 12:00am
 - Due Date: September 28, 2020 at 1:30pm
