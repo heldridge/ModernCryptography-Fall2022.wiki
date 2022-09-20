@@ -55,9 +55,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 - Additional Reading: Chapter [9, 10.1](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf) from Notes by Yehuda Lindell and Chapter [7](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap7.pdf) and Chapter [15](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap15.pdf) from The Joy of Cryptography
 
-**Oct 10: Encryption II**
-
-- Additional Reading: [El Gamal Encryption](https://lucatrevisan.wordpress.com/2009/04/08/cs276-lecture-17-el-gamal/)
+**Oct 10: Advanced Class: Differential Privacy (Guest Lecture by [Jalaj Upadhyay](https://sites.google.com/view/jalajupadhyay/home))
 
 **Oct 12: Review Class**
 
@@ -65,46 +63,46 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Oct 17: Midterm (No class)**
 
-**Oct 19: Authentication I**
+**Oct 19: Encryption II**
 
-- Additional Reading: Notes by Yehuda Lindell- Chapter [11, 12](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
+- Additional Reading: [El Gamal Encryption](https://lucatrevisan.wordpress.com/2009/04/08/cs276-lecture-17-el-gamal/)
 
 **Oct 21: HW4 released (Due on Nov 2 at 1:30pm)**
 
-**Oct 24: Authentication II**
+**Oct 24: Authentication I**
+
+- Additional Reading: Notes by Yehuda Lindell- Chapter [11, 12](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
+
+**Oct 26: Authentication II**
 
 - Reading: [Number-theoretic Hash Functions](https://www.cs.cornell.edu/courses/cs6830/2009fa/scribes/lecture21.pdf), [Random Oracles and Full Domain Hash](https://www.cs.bu.edu/~reyzin/teaching/f04cs538/oldnotes/notes19-20.pdf)
 
-**Oct 26: Zero Knowledge I**
+**Oct 31: Zero Knowledge I**
 
 - Additional Reading: Notes by Yehuda Lindell-[Chapters 5.3, 6](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf), Physical ZK-[ZK Proofs for Nuclear Warhead Verification](http://www.boazbarak.org/Papers/nuclear-zk.ppsx), Mike Rosulek- [ZK Proofs for Sudoku and Where's Waldo](http://web.engr.oregonstate.edu/~rosulekm/pubs/zk-waldo-talk.pdf)
 
-**Oct 31: Zero Knowledge II**
+**Nov 2: Zero Knowledge II**
 
 - Additional Reading: Notes by Yehuda Lindell-[Chapters 7](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf), Oded Goldreich- [ZK twenty years after its invention](http://www.wisdom.weizmann.ac.il/~oded/PS/zk-tut02v4.ps) and Boaz Barak- [How to do Non-Black-Box Simulation](http://www.boazbarak.org/Papers/nonbb.pdf)
 
-**Nov 2: Non-Interactive Zero Knowledge**
+**Nov 4: HW5 released (Due on Nov 16 at 1:30pm)**
+
+**Nov 7: Non-Interactive Zero Knowledge**
 
 - Reading: [Notes on Fiat Shamir](https://www.cs.jhu.edu/~susan/600.641/scribes/lecture11.pdf) by Susan Hohenberger
 - **HW4 due at 1:30pm**
 
-**Oct 4: HW5 released (Due on Nov 2 at 1:30pm)**
-
-**Nov 7: CCA Security**
+**Nov 9: CCA Security**
 
 - Additional Notes
 
-**Nov 9: Secure Computation I**
+**Nov 14: Secure Computation I**
 
 - Additional Reading: Notes by Yehuda Lindell-[Chapters 13](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 
-**Nov 14: Secure Computation II**
+**Nov 16: Secure Computation II**
 
 - Additional Reading: Yao's Protocol with Proof - [Lindell-Pinkas](https://eprint.iacr.org/2004/175.pdf)
-
-**Nov 16: Secure Computation III**
-
-- Additional Reading: [Threshold Secret Sharing](https://people.eecs.berkeley.edu/~daw/teaching/cs276-s04/22.pdf), Notes by Yehuda Lindell-[Chapters 13](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 - **HW5 due at 1:30pm**
 
 **Nov 18: HW6 released (Due on Dec 7 at 1:30pm)**
@@ -113,7 +111,9 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Nov 23: No class, Fall Recess**
 
-**Nov 28: Advanced Class TBD**
+**Nov 28: Secure Computation III**
+
+- Additional Reading: [Threshold Secret Sharing](https://people.eecs.berkeley.edu/~daw/teaching/cs276-s04/22.pdf), Notes by Yehuda Lindell-[Chapters 13](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 
 **Nov 30: Advanced Class TBD**
 
