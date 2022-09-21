@@ -33,7 +33,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Additional Reading: Chapter [2](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.140.9755&rep=rep1&type=pdf) from Lecture Notes by Goldwasser and Bellare.
 
 **Sep 21: One-Way Functions II**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L06__OWF.pdf)
 - Additional Reading: Hardness Amplification - Chapter [2.4](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf)
 
 **Sep 26: Hard Core Predicates**
