@@ -37,11 +37,11 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Additional Reading: Hardness Amplification - Chapter [2.4](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf)
 
 **Sep 26: Hard Core Predicates**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L07_OWF.pdf)
 - Additional Reading: Goldreich-Levin Theorem - Chapter [3.4](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) and Levin's Universal OWFs - Chapter [2.13](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf)
 
 **Sep 28: Pseudorandomness IV**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L07_PRF.pdf)
 - Additional Reading: Chapter [6](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap6.pdf) from The Joy of Cryptography and Chapter [5.1, 5.2](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf) from Notes by Yehuda Lindell
 - **HW2 due at 1:30pm**
 
