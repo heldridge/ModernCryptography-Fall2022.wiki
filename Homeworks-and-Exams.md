@@ -17,7 +17,7 @@ file is in the same directory.
 - Release Date: September 16, 2022 at 12:00am
 - Due Date: September 28, 2020 at 1:30pm
 
-Homework 3
+[Homework 3](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/hw3.pdf)
 
 - Release Date: September 30, 2022 at 12:00am
 - Due Date: October 12, 2020 at 1:30pm
