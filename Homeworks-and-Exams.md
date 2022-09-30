@@ -19,6 +19,8 @@ file is in the same directory.
 
 [Homework 3](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/hw3.pdf)
 
+[LaTeX version](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/latex/hw3.tex)
+
 - Release Date: September 30, 2022 at 12:00am
 - Due Date: October 12, 2020 at 1:30pm
 
