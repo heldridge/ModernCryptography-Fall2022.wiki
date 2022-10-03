@@ -56,7 +56,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Sep 30: HW3 released (Due on Oct 12 at 1:30pm)**
 
 **Oct 3: Pseudorandomness V and Key Exchange**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L09__PRF___Key_Exchange.pdf)
 - Additional Reading: Chapter [14](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap14.pdf) from The Joy of Cryptography
 
 **Oct 5: Encryption I**
