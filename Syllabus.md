@@ -1,4 +1,4 @@
-The syllabus below is tentative and dates and topics may change. Lecture Slides and additional reading material will be updated here on a regular basis. 
+The syllabus below is tentative and dates and topics may change. Lecture Slides and additional reading material will be updated here on a regular basis.
 
 **Aug 29: Introduction**
 
@@ -6,6 +6,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Required reading: Chapter [0](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap0.pdf) from The Joy of Cryptography
 
 **Aug 31: One-time Pad and Basics of Provable Security I**
+
 - [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L01__OTP_and_ProvSec_I.pdf)
 - Additional reading: Chapter [1](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap1.pdf) and [2](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap2.pdf) from The Joy of Cryptography.
 
@@ -14,14 +15,17 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Sep 5: Labor Day (No class)**
 
 **Sep 7: Basics of Provable Security II**
+
 - [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L02__ProvSec_II.pdf)
 - Additional reading: Chapter [2](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap2.pdf) from The Joy of Cryptography.
 
 **Sep 12: Computational Security and Pseudorandomness I**
+
 - [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L03__CompSec.pdf)
 - Additional reading: Chapter [4](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap4.pdf) and [5](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap5.pdf) from The Joy of Cryptography.
 
 **Sep 14: Pseudorandomness II**
+
 - [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L04__PRG.pdf)
 - Additional Reading: Chapter [5](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap5.pdf) from The Joy of Cryptography and Chapter [4](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf) from Notes by Yehuda Lindell
 - **HW1 due at 1:30pm**
@@ -29,19 +33,23 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Sep 16: HW2 released (Due on Sep 28 at 1:30pm)**
 
 **Sep 19: Pseudorandomness III and One-Way Functions I**
+
 - [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L05__PRG___OWF.pdf)
 - Additional Reading: Chapter [2](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.140.9755&rep=rep1&type=pdf) from Lecture Notes by Goldwasser and Bellare.
 
 **Sep 21: One-Way Functions II**
+
 - [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L06__OWF.pdf)
 - Additional Reading: Hardness Amplification - Chapter [2.4](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf)
 
 **Sep 26: Hard Core Predicates**
-- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L07_OWF.pdf)
+
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L07_Hardcore_Predicates.pdf)
 - Additional Reading: Goldreich-Levin Theorem - Chapter [3.4](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) and Levin's Universal OWFs - Chapter [2.13](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf)
 
 **Sep 28: Pseudorandomness IV**
-- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L07_PRF.pdf)
+
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L08_PRF.pdf)
 - Additional Reading: Chapter [6](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap6.pdf) from The Joy of Cryptography and Chapter [5.1, 5.2](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf) from Notes by Yehuda Lindell
 - **HW2 due at 1:30pm**
 
@@ -55,7 +63,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 - Additional Reading: Chapter [9, 10.1](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf) from Notes by Yehuda Lindell and Chapter [7](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap7.pdf) and Chapter [15](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap15.pdf) from The Joy of Cryptography
 
-**Oct 10: Advanced Class: Differential Privacy (Guest Lecture by [Jalaj Upadhyay](https://sites.google.com/view/jalajupadhyay/home))
+\*\*Oct 10: Advanced Class: Differential Privacy (Guest Lecture by [Jalaj Upadhyay](https://sites.google.com/view/jalajupadhyay/home))
 
 **Oct 12: Review Class**
 
