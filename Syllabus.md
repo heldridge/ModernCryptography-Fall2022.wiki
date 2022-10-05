@@ -60,7 +60,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Additional Reading: Chapter [14](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap14.pdf) from The Joy of Cryptography
 
 **Oct 5: Encryption I**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L10__Encryption.pdf)
 - Additional Reading: Chapter [9, 10.1](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf) from Notes by Yehuda Lindell and Chapter [7](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap7.pdf) and Chapter [15](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap15.pdf) from The Joy of Cryptography
 
 \*\*Oct 10: Advanced Class: Differential Privacy (Guest Lecture by [Jalaj Upadhyay](https://sites.google.com/view/jalajupadhyay/home))
