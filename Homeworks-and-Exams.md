@@ -24,7 +24,9 @@ file is in the same directory.
 - Release Date: September 30, 2022 at 12:00am
 - Due Date: October 12, 2020 at 1:30pm
 
-Homework 4
+[Homework 4](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/hw4.pdf)
+
+[LaTeX version](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/latex/hw4.tex)
 
 - Release Date: October 21, 2022 at 12:00am
 - Due Date: November 2, 2020 at 1:30pm
