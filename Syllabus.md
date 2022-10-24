@@ -81,7 +81,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Oct 21: HW4 released (Due on Nov 2 at 1:30pm)**
 
 **Oct 24: Authentication I**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L11_Authentication.pdf)
 - Additional Reading: Notes by Yehuda Lindell- Chapter [11, 12](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 
 **Oct 26: Authentication II**
