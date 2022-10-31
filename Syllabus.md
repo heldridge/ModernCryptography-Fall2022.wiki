@@ -89,7 +89,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Reading: [Number-theoretic Hash Functions](https://www.cs.cornell.edu/courses/cs6830/2009fa/scribes/lecture21.pdf), [Random Oracles and Full Domain Hash](https://www.cs.bu.edu/~reyzin/teaching/f04cs538/oldnotes/notes19-20.pdf)
 
 **Oct 31: Zero Knowledge I**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L14__Zero_knowledge.pdf)
 - Additional Reading: Notes by Yehuda Lindell-[Chapters 5.3, 6](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf), Physical ZK-[ZK Proofs for Nuclear Warhead Verification](http://www.boazbarak.org/Papers/nuclear-zk.ppsx), Mike Rosulek- [ZK Proofs for Sudoku and Where's Waldo](http://web.engr.oregonstate.edu/~rosulekm/pubs/zk-waldo-talk.pdf)
 
 **Nov 2: Zero Knowledge II**
