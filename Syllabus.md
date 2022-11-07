@@ -75,7 +75,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Oct 17: Midterm (No class)**
 
 **Oct 19: Encryption II**
-
+- Board Lecture
 - Additional Reading: [El Gamal Encryption](https://lucatrevisan.wordpress.com/2009/04/08/cs276-lecture-17-el-gamal/)
 
 **Oct 21: HW4 released (Due on Nov 2 at 1:30pm)**
@@ -85,7 +85,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Additional Reading: Notes by Yehuda Lindell- Chapter [11, 12](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 
 **Oct 26: Authentication II**
-
+- Board Lecture
 - Reading: [Number-theoretic Hash Functions](https://www.cs.cornell.edu/courses/cs6830/2009fa/scribes/lecture21.pdf), [Random Oracles and Full Domain Hash](https://www.cs.bu.edu/~reyzin/teaching/f04cs538/oldnotes/notes19-20.pdf)
 
 **Oct 31: Zero Knowledge I**
@@ -100,7 +100,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Nov 4: HW5 released (Due on Nov 16 at 1:30pm)**
 
 **Nov 7: Non-Interactive Zero Knowledge**
-
+- Board Lecture
 - Reading: [Notes on Fiat Shamir](https://www.cs.jhu.edu/~susan/600.641/scribes/lecture11.pdf) by Susan Hohenberger
 
 **Nov 9: CCA Security**
