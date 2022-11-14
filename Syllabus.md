@@ -105,7 +105,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Nov 9: CCA Security (I) **
 - [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L17.pdf)
-- Additional Notes
+- Reading: [Apple iMessage Attack](https://isi.jhu.edu/~mgreen/imessage.pdf)
 
 **Nov 14: CCA Security (II) **
 - See slides from previous lecture
