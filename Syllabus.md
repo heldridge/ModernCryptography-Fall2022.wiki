@@ -103,17 +103,16 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Board Lecture
 - Reading: [Notes on Fiat Shamir](https://www.cs.jhu.edu/~susan/600.641/scribes/lecture11.pdf) by Susan Hohenberger
 
-**Nov 9: CCA Security**
-
+**Nov 9: CCA Security (I) **
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L17.pdf)
 - Additional Notes
 
-**Nov 14: Secure Computation I**
+**Nov 14: CCA Security (II) **
+- See slides from previous lecture
+
+**Nov 16: Secure Computation I**
 
 - Additional Reading: Notes by Yehuda Lindell-[Chapters 13](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
-
-**Nov 16: Secure Computation II**
-
-- Additional Reading: Yao's Protocol with Proof - [Lindell-Pinkas](https://eprint.iacr.org/2004/175.pdf)
 - **HW5 due at 1:30pm**
 
 **Nov 18: HW6 released (Due on Dec 7 at 1:30pm)**
@@ -122,11 +121,13 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Nov 23: No class, Fall Recess**
 
-**Nov 28: Secure Computation III**
+**Nov 28: Secure Computation II**
+
+- Additional Reading: Yao's Protocol with Proof - [Lindell-Pinkas](https://eprint.iacr.org/2004/175.pdf)
+
+**Nov 30: Secure Computation III**
 
 - Additional Reading: [Threshold Secret Sharing](https://people.eecs.berkeley.edu/~daw/teaching/cs276-s04/22.pdf), Notes by Yehuda Lindell-[Chapters 13](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
-
-**Nov 30: Advanced Class TBD**
 
 **Dec 5: Advanced Class TBD**
 
