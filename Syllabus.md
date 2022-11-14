@@ -103,11 +103,11 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Board Lecture
 - Reading: [Notes on Fiat Shamir](https://www.cs.jhu.edu/~susan/600.641/scribes/lecture11.pdf) by Susan Hohenberger
 
-**Nov 9: CCA Security (I) **
+**Nov 9: CCA Security (I)**
 - [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L17.pdf)
 - Reading: [Apple iMessage Attack](https://isi.jhu.edu/~mgreen/imessage.pdf)
 
-**Nov 14: CCA Security (II) **
+**Nov 14: CCA Security (II)**
 - See slides from previous lecture
 
 **Nov 16: Secure Computation I**
