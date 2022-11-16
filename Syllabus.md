@@ -111,7 +111,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - See slides from previous lecture
 
 **Nov 16: Secure Computation I**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L19.pdf)
 - Additional Reading: Notes by Yehuda Lindell-[Chapters 13](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 - **HW5 due at 1:30pm**
 
