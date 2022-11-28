@@ -122,7 +122,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Nov 23: No class, Fall Recess**
 
 **Nov 28: Secure Computation II**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L20.pdf)
 - Additional Reading: Yao's Protocol with Proof - [Lindell-Pinkas](https://eprint.iacr.org/2004/175.pdf)
 
 **Nov 30: Secure Computation III**
