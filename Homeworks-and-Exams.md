@@ -44,4 +44,9 @@ Homework 6
 - Release Date: November 18, 2022 at 12:00am
 - Due Date: December 7, 2020 at 1:30pm
 
+[Homework 6](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/hw6.pdf)
+
+[LaTeX version](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/homeworks/latex/hw6.tex)
+
+
 [Midterm](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/midterm.pdf)
