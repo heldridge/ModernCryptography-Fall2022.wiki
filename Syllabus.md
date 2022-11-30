@@ -126,7 +126,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 - Additional Reading: Yao's Protocol with Proof - [Lindell-Pinkas](https://eprint.iacr.org/2004/175.pdf)
 
 **Nov 30: Secure Computation III**
-
+- [Lecture Slides](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/L21.pdf)
 - Additional Reading: [Threshold Secret Sharing](https://people.eecs.berkeley.edu/~daw/teaching/cs276-s04/22.pdf), Notes by Yehuda Lindell-[Chapters 13](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 
 **Dec 5: Advanced Class TBD**
