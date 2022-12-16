@@ -49,3 +49,6 @@ file is in the same directory.
 
 
 [Midterm](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/midterm.pdf)
+
+
+[Final](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/final.pdf)
