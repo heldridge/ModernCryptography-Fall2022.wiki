@@ -52,3 +52,5 @@ file is in the same directory.
 
 
 [Final](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/final.pdf)
+
+[LaTeX version](https://github.com/heldridge/ModernCryptography-Fall2022/blob/main/final.tex)
